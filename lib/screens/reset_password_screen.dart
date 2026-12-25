@@ -39,7 +39,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       if(!mounted)return;
       setState(() {
         _isError = false;
-        _bannerMessage = 'Reset link sent to $email. Check your inbox and spam folder.';
+        _bannerMessage = 'Reset link sent to ${email.text.trim()}. Check your inbox and spam folder.';
       });
     }on AuthException catch (e){
       setState(() {
